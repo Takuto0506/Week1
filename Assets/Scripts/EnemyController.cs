@@ -1,0 +1,20 @@
+using UnityEngine;
+
+public class EnemyController : MonoBehaviour
+{
+    public Transform player;
+    public float speed = 2f;
+
+    void Update()
+    {
+        // ÉvÉåÉCÉÑÅ[Çí«Ç¢Ç©ÇØÇÈ
+        if (player != null)
+        {
+            transform.position = Vector2.MoveTowards(
+                transform.position,
+                player.position,
+                speed * Time.deltaTime
+            );
+        }
+    }
+}
