@@ -1,12 +1,91 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\student\\Documents\\Week1\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Week1\\assets\\scripts\\week2\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\week2\\fruit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|c:\\users\\student\\documents\\week1\\assets\\scripts\\week2\\gamemanager2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\week2\\gamemanager2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|c:\\users\\student\\documents\\week1\\assets\\scripts\\week2\\fruitspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\week2\\fruitspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Week1\\assets\\scripts\\week2\\playercontroller2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C067C4B2-3EDC-36B6-ECDC-BEEF8D25892A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\week2\\playercontroller2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Gamemanager2.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\Gamemanager2.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Week2\\Gamemanager2.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\Gamemanager2.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Week2\\Gamemanager2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:13:31.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FruitSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\FruitSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Week2\\FruitSpawner.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\FruitSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Week2\\FruitSpawner.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:12:56.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fruit.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\Fruit.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Week2\\Fruit.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\Fruit.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Week2\\Fruit.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:11:53.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerController2.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\PlayerController2.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Week2\\PlayerController2.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Week1\\Assets\\Scripts\\Week2\\PlayerController2.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Week2\\PlayerController2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:09:43.962Z"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
